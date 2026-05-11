@@ -1,0 +1,17 @@
+# Local Playwright MCP cache
+.playwright-mcp/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Local test artifacts that shouldn't be checked in
+*.log
+.env
+.env.local
+
+# Large evidence files — uncomment if you don't want them in git
+# evidence/*.mp4
+# evidence/*.mov

@@ -1,0 +1,175 @@
+# Index
+
+Catalog of every page in this wiki. Format: `- [[path/page]] — one-line summary`. Keep sorted within each section.
+
+## Sources
+
+- [[sources/mate-academy-agile]] — Mate Academy QA Manual, "SDLC" lesson, theory page on Agile principles, 8-step workflow, pros and cons
+- [[sources/mate-academy-automation-status]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on manual/automated and the Testing Pyramid
+- [[sources/mate-academy-bug-fix-cost]] — Mate Academy QA Manual, "SDLC" lesson, theory page on bug-fix cost growing with SDLC stage (concept; no numbers)
+- [[sources/mate-academy-bug-lifecycle]] — Mate Academy QA Manual, "Bug Reports in details" lesson, theory page on the bug status workflow (New → Closed) plus tools (Jira, Azure, ClickUp)
+- [[sources/mate-academy-bug-report-fields]] — Mate Academy QA Manual, "Bug Reports in details" lesson, deep-dive on the seven fields plus three additional ones (reproducibility rate, precondition, version)
+- [[sources/mate-academy-bug-reports-in-details-summary]] — Mate Academy QA Manual, "Bug Reports in details" lesson, summary/recap (consolidates fields + severity/priority + lifecycle; links to slide deck, templates, checklists)
+- [[sources/mate-academy-bug-reports-structure]] — Mate Academy QA Manual, "What is a Bug Report" lesson, theory page on report types and the seven essential fields
+- [[sources/mate-academy-bug-reports-summary]] — Mate Academy QA Manual, "What is a Bug Report" lesson, summary/recap page (consolidates structure + categorization; links to slide deck and bug-examples sheet)
+- [[sources/mate-academy-bug-reports-useful-links]] — Mate Academy QA Manual, "What is a Bug Report" lesson, reading-list page (templates, checklists, 5 articles; ingestion candidates with priority order)
+- [[sources/mate-academy-by-object-of-testing]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on functional/non-functional and seven non-functional types
+- [[sources/mate-academy-code-execution-and-system-understanding]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on static/dynamic and black/white/grey box
+- [[sources/mate-academy-decision-table]] — Mate Academy QA Manual, "Test Design Techniques" lesson, theory page on decision table testing
+- [[sources/mate-academy-decomposition]] — Mate Academy QA Manual, "Decomposition" lesson, theory page on breaking a product into testing folders
+- [[sources/mate-academy-equivalence-classes-boundary-values]] — Mate Academy QA Manual, "Test Design Techniques" lesson, theory page on equivalence partitioning and boundary value analysis
+- [[sources/mate-academy-execution-pass-rates]] — Mate Academy QA Manual, "Test Cases" lesson, theory page on execution rate and pass rate metrics
+- [[sources/mate-academy-functional-nonfunctional-bugs]] — Mate Academy QA Manual, "What is a Bug Report" lesson, theory page categorizing bugs (functional + four non-functional sub-types)
+- [[sources/mate-academy-jira-board]] — Mate Academy QA Manual, "TestRail & Jira" lesson, hands-on Jira board: sprint mechanics, time logging, custom workflow configuration
+- [[sources/mate-academy-jira-overview]] — Mate Academy QA Manual, "TestRail & Jira" lesson, hands-on Jira walkthrough (issue types, linking, fields)
+- [[sources/mate-academy-jira-testrail-overview]] — Mate Academy QA Manual, "TestRail & Jira" lesson, overview theory page introducing Jira + TestRail and naming alternatives
+- [[sources/mate-academy-kanban]] — Mate Academy QA Manual, "SDLC" lesson, theory page on Kanban (board, WIP, pull, continuous improvement)
+- [[sources/mate-academy-levels-of-testing]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on the four testing levels (incl. alpha/beta)
+- [[sources/mate-academy-pairwise]] — Mate Academy QA Manual, "Test Design Techniques" lesson, theory page on pairwise testing
+- [[sources/mate-academy-preparation-status]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on exploratory/ad-hoc/scripted/monkey
+- [[sources/mate-academy-priority-severity]] — Mate Academy QA Manual, "Bug Reports in details" lesson, theory page distinguishing severity (4 levels, tester-owned) and priority (3 levels, PM-owned)
+- [[sources/mate-academy-qa-qc]] — Mate Academy QA Manual, "STLC" lesson, theory page distinguishing Tester / QC / QA roles + disciplines
+- [[sources/mate-academy-related-to-changes]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on smoke/sanity/regression/retesting
+- [[sources/mate-academy-requirements]] — Mate Academy QA Manual, "Requirements" lesson, comprehensive theory page covering types, levels, formats (use-case + user story), functional/non-functional, and the 5 quality criteria
+- [[sources/mate-academy-risk-rtm-permission]] — Mate Academy QA Manual, "Test Design Techniques" lesson, triple-header on Risk Testing, RTM, and Permission Testing
+- [[sources/mate-academy-scenarios]] — Mate Academy QA Manual, "Testing Types" lesson, theory page on positive vs negative testing
+- [[sources/mate-academy-scrum]] — Mate Academy QA Manual, "SDLC" lesson, theory page on Scrum: framework, sprints, three roles, two estimation methods
+- [[sources/mate-academy-sdlc-overview-waterfall-v-model]] — Mate Academy QA Manual, "SDLC" lesson, theory page on SDLC overview, Waterfall model, and V-Model
+- [[sources/mate-academy-sdlc-summary]] — Mate Academy QA Manual, "SDLC" lesson, summary/recap (consolidates all 6 content pages; links to slide deck)
+- [[sources/mate-academy-software-quality-characteristics]] — Mate Academy QA Manual, "What is QA" lesson, theory page on ISO 9126 / PURE FM
+- [[sources/mate-academy-software-testing-goals]] — Mate Academy QA Manual, "What is QA" lesson, theory page listing six testing goals
+- [[sources/mate-academy-state-transition-diagram]] — Mate Academy QA Manual, "Test Design Techniques" lesson, theory page on state transition diagrams
+- [[sources/mate-academy-stlc]] — Mate Academy QA Manual, "STLC" lesson, theory page on the 6 STLC stages plus entry/exit criteria
+- [[sources/mate-academy-stlc-summary]] — Mate Academy QA Manual, "STLC" lesson, summary/recap (consolidates all 3 content pages; no slide deck this time)
+- [[sources/mate-academy-test-case-structure]] — Mate Academy QA Manual, "Test Cases" lesson, theory page on the 11 fields of a test case (7 core + 4 additional)
+- [[sources/mate-academy-test-cases-summary]] — Mate Academy QA Manual, "Test Cases" lesson, summary/recap (consolidates all 4 theory pages; folds in resource list since lesson has no separate Useful Links)
+- [[sources/mate-academy-test-checklist]] — Mate Academy QA Manual, "Test Checklist" lesson, theory page on checklists with a 6-domain web app checklist (incl. database testing as a new domain)
+- [[sources/mate-academy-test-design-summary]] — Mate Academy QA Manual, "Test Design Techniques" lesson, summary/recap (all 5 content pages; surfaces internal contradiction on pairwise's "at least vs at most")
+- [[sources/mate-academy-test-engineer-responsibility]] — Mate Academy QA Manual, "What is QA" lesson, theory page on the Test Engineer role
+- [[sources/mate-academy-test-plan-detailed]] — Mate Academy QA Manual, "Test Plan" lesson, deep-dive 8-step process for creating a test plan; introduces Suspension criteria
+- [[sources/mate-academy-testing-principles]] — Mate Academy QA Manual, "STLC" lesson, theory page on the 7 ISTQB testing principles
+- [[sources/mate-academy-testing-types-summary]] — Mate Academy QA Manual, "Testing Types" lesson, summary/recap page (consolidates the seven theory pages; links to slide deck)
+- [[sources/mate-academy-testing-types-useful-links]] — Mate Academy QA Manual, "Testing Types" lesson, reading-list page (6 external articles; ingestion candidates with priority order)
+- [[sources/mate-academy-ui-elements-guide]] — Mate Academy QA Manual, "What is a Bug Report" lesson, UI terminology glossary (action terms, identifier terms, input/output/nav elements)
+- [[sources/mate-academy-validation-verification]] — Mate Academy QA Manual, "SDLC" lesson, theory page on the V&V distinction (Boehm's "right product / product right" formulation)
+- [[sources/mate-academy-what-is-qa-summary]] — Mate Academy QA Manual, "What is QA" lesson, summary/recap page (consolidates the four theory pages; links to slide deck)
+- [[sources/mate-academy-what-is-test-case]] — Mate Academy QA Manual, "Test Cases" lesson, theory page defining test case and test suite
+- [[sources/mate-academy-why-we-need-test-cases]] — Mate Academy QA Manual, "Test Cases" lesson, theory page on reasons, workflow, and test management tools
+- [[sources/mate-academy-what-is-testing]] — Mate Academy QA Manual, "What is QA" lesson, first theory page (Software Testing & Software Quality)
+- [[sources/wikipedia-iso-iec-9126]] — Wikipedia article on ISO/IEC 9126: history, four-part structure, full sub-characteristics, transition to ISO 25010
+
+## Concepts
+
+- [[concepts/acceptance-criteria]] — testable conditions that gate user-story completion; Given-When-Then / bullet formats
+- [[concepts/ad-hoc-testing]] — unstructured opportunistic testing without a plan; least disciplined form
+- [[concepts/agile]] — iterative, value-driven SDLC; Manifesto's 4 values + 12 principles; Scrum/Kanban/XP frameworks
+- [[concepts/automated-testing]] — tests executed by tools; smoke and regression are the canonical candidates
+- [[concepts/automation-status-testing]] — axis: manual vs automated; senior framing automation as investment, not default
+- [[concepts/black-box-testing]] — testing from the end user's perspective with no system-internal knowledge
+- [[concepts/bug-categories]] — functional vs non-functional plus sub-types (GUI, performance, content, UX); flags missing security and compatibility categories
+- [[concepts/bug-fix-cost]] — defects cost exponentially more to fix the later they're found; Boehm's curve (1×→1000×); shift-left is the response
+- [[concepts/bug-lifecycle]] — bug state machine: New → Assigned → Open → In Progress → Fixed → Retest → Closed, with rejection branches and "can't reproduce" protocol
+- [[concepts/bug-report]] — structured artifact for capturing a defect; pre-checks, descriptive vs prescriptive, fields, severity vs priority, lifecycle
+- [[concepts/change-related-testing]] — axis: smoke → sanity → regression, plus retesting; classification by relation to a code change
+- [[concepts/checklist]] — a set of rules/criteria; high-level vs low-level; lighter cousin of test cases
+- [[concepts/compatibility-testing]] — same tests passing across browsers, OSes, devices; group by rendering engine
+- [[concepts/database-testing]] — schema, integrity, stored procedures, DML, query perf; deepest non-infra test layer
+- [[concepts/decision-table-testing]] — combinations of conditions → outputs; for complex business logic; pairs with equivalence partitioning for non-binary inputs
+- [[concepts/decomposition]] — breaking the product into logical folders for test placement; mirrors product structure
+- [[concepts/dynamic-testing]] — execution-based testing; the umbrella for most test activity (validation)
+- [[concepts/edge-case]] — situation hard to reproduce but likely to produce bugs; a tester's job to surface
+- [[concepts/boundary-value-analysis]] — pick values *on*, *below*, *above* each boundary; pairs with equivalence classes
+- [[concepts/end-to-end-testing]] — UI-driven full-stack automation; apex of the pyramid; brittle, slow, valuable
+- [[concepts/entry-and-exit-criteria]] — formal stage gates: entry (when start), suspension (when pause), exit (when done); DoR/DoD in Agile
+- [[concepts/equivalence-class-testing]] — group inputs into classes; pick one representative per class; black-box technique
+- [[concepts/execution-and-pass-rates]] — two cycle-health metrics: Execution rate (Executed/Planned) and Pass rate; both target ~90%, calibrated against critical checks
+- [[concepts/exploratory-testing]] — simultaneous learning, design, and execution (Kaner); industry-standard meaning
+- [[concepts/functional-testing]] — testing against functional requirements: feed inputs, check outputs
+- [[concepts/grey-box-testing]] — partial-knowledge testing using tools (DevTools, logs, API clients) for bug localization
+- [[concepts/gui-testing]] — visual-layer testing for broken images, layout, overlap; not the same as usability
+- [[concepts/integration-testing]] — verifies combined units work together; targets interfaces between modules
+- [[concepts/internationalization-testing]] — i18n: architectural readiness for any locale (extracted strings, formatters, RTL)
+- [[concepts/kanban]] — continuous-flow Agile framework; from Toyota; WIP limits, pull, Lead/Cycle/Throughput, Little's Law
+- [[concepts/localization-testing]] — l10n: per-locale adaptation (translations, currency/date formats, cultural fit)
+- [[concepts/manual-testing]] — human-executed tests; for unstable areas, exploratory work, and subjective judgment
+- [[concepts/monkey-testing]] — random/chaotic automated input; ancestor of fuzz and property-based testing
+- [[concepts/negative-testing]] — testing unexpected behavior, restriction bypass, error paths; finds the most bugs
+- [[concepts/non-functional-testing]] — everything beyond "does it work": performance, security, usability, etc.
+- [[concepts/object-of-testing]] — axis 8: functional vs non-functional, with seven non-functional sub-types
+- [[concepts/pairwise-testing]] — covers every *pair* of input values; combinatorial reduction; pairs with equivalence classes
+- [[concepts/performance-testing]] — load, stress, volume, spike (and missing: endurance, scalability)
+- [[concepts/permission-testing]] — authorization sub-domain of security; vertical/horizontal escalation; OWASP #1
+- [[concepts/positive-testing]] — testing the happy path with valid input; necessary but not sufficient
+- [[concepts/preparation-status-testing]] — axis: scripted → exploratory → ad-hoc → monkey, by preparation level
+- [[concepts/qa-vs-qc]] — discipline distinction: QA = proactive process; QC = reactive product; titles conflate them in industry
+- [[concepts/regression-testing]] — re-runs previously passing tests after a change to catch newly-introduced breakage
+- [[concepts/requirements]] — what software must fulfill; types (explicit/implicit), levels (business/user/product), formats (use-case/user-story/PRD/SRS/FS); roles (BA/PO/team)
+- [[concepts/requirements-quality-criteria]] — 5 canonical criteria: atomic, consistent, unambiguous, complete, testable (IEEE 830 / ISO 29148)
+- [[concepts/requirements-traceability-matrix]] — RTM: maps requirements → test cases for completeness; many-to-many; bidirectional
+- [[concepts/retesting]] — re-runs the specific failing test against a bug fix to confirm it
+- [[concepts/risk-based-testing]] — strategy: test effort proportional to risk (probability × impact); resolves the priority-flips-for-security thread
+- [[concepts/sanity-testing]] — narrow check on a new build that the changed area works; runs before regression
+- [[concepts/scripted-testing]] — execution against pre-written test cases; repeatable, traceable, automatable, brittle
+- [[concepts/scrum]] — Agile framework: sprints, three roles (PO/SM/Developers), five events, three artifacts + commitments
+- [[concepts/sdlc]] — Software Development Life Cycle: process from conception to maintenance; many models (Waterfall/V-Model/Agile/Scrum/Kanban)
+- [[concepts/security-testing]] — vulnerability hunting (XSS, SQLi, CORS, MITM, DoS); junior-level coverage in this source
+- [[concepts/severity-and-priority]] — independent triage axes: severity (technical impact, tester-set, S1–S4) vs priority (business urgency, PM-set, P1–P3)
+- [[concepts/smoke-testing]] — broad shallow check that a build is stable enough to test further
+- [[concepts/software-quality]] — how well software meets explicit and implicit requirements
+- [[concepts/software-quality-characteristics]] — ISO 9126 / 25010 decomposition; PURE FM mnemonic; with contradiction flags vs Mate Academy
+- [[concepts/software-testing]] — investigation that informs stakeholders by comparing expected vs actual
+- [[concepts/software-testing-goals]] — why we test: early risk discovery, faster feedback, lower support cost, better quality, explicit dependencies, safer change
+- [[concepts/stakeholder]] — anyone who can make decisions about the activity, and whom testing reports to
+- [[concepts/state-transition-testing]] — STD: object/states/transitions; "arrows are tests"; covers transition+invalid-transition coverage; bug-lifecycle is the worked example
+- [[concepts/static-testing]] — non-execution testing: code review, refactoring, doc testing; defect prevention
+- [[concepts/stlc]] — Software Testing Life Cycle: 6 stages (Req Analysis → Test Planning → Case Dev → Env Setup → Execution → Closure); parallels SDLC
+- [[concepts/system-testing]] — full integrated product on production-like infra; emergent behavior, cross-cutting quality
+- [[concepts/test-case]] — single piece of test documentation: inputs, conditions, expected results
+- [[concepts/test-plan]] — tactical per-project document; IEEE 829 structure; output of STLC stage 2
+- [[concepts/test-strategy]] — strategic cross-project document; sets QA direction; org-level
+- [[concepts/test-design]] — stage where test cases are designed; umbrella for techniques (equivalence, boundary, decision table, pairwise, etc.)
+- [[concepts/test-engineer]] — the role: QA engineer / test engineer / SDET; collaborator rather than gatekeeper
+- [[concepts/test-scenarios]] — axis: positive (happy path) vs negative (unexpected behavior, restrictions, errors)
+- [[concepts/test-suite]] — set of related test cases; functional (login suite) or purpose-driven (smoke suite, regression suite)
+- [[concepts/testing-levels]] — axis: Unit → Integration → System → UAT, scoped from smallest to whole product
+- [[concepts/testing-principles]] — the canonical 7 ISTQB principles: defects-not-absence, exhaustive-impossible, early-saves, clusters, pesticide, context, fallacy
+- [[concepts/testing-pyramid]] — distribution heuristic for automated tests across levels: many unit, fewer integration, fewest e2e
+- [[concepts/testing-types]] — umbrella: testing classifies along multiple cross-cutting axes (8 from Mate Academy)
+- [[concepts/ui-elements-glossary]] — reference vocabulary for actions, identifiers, inputs, outputs, navigation; used in bug reports
+- [[concepts/unit-testing]] — testing the smallest part in isolation; developer-written, typically white-box
+- [[concepts/usability-testing]] — UX-focused testing; introduces UI vs UX distinction and A/B testing
+- [[concepts/use-case]] — UML actor + system interactions for complex workflows; structured-methods alternative to user stories
+- [[concepts/user-acceptance-testing]] — final release-gate validation against user need; alpha (internal) and beta (external) testing
+- [[concepts/user-story]] — *As [who], I want [what] so that [why]*; INVEST + 3 C's; Agile/Scrum unit of work
+- [[concepts/v-model]] — sequential SDLC; pairs each dev stage with its test stage; the four test levels mapped onto SDLC artifacts
+- [[concepts/validation-and-verification]] — V&V: are we building the *right* product (validation) vs are we building the product *right* (verification)?
+- [[concepts/waterfall-model]] — strictly sequential SDLC; documented, predictable, inflexible; persists in regulated industries
+- [[concepts/white-box-testing]] — testing with full code visibility; targets internal branches and edge cases
+
+## Entities
+
+- [[entities/asana]] — PM tool; cleaner UX than Jira; PM-first not engineering-first
+- [[entities/azure-devops]] — Microsoft's all-in-one DevOps suite (Boards, Repos, Pipelines, Test Plans); strong in Microsoft-centric shops
+- [[entities/browser-rendering-engines]] — Blink, Gecko, WebKit; the right unit for compatibility testing
+- [[entities/clickup]] — flexible all-in-one productivity tool; lighter alternative to Jira
+- [[entities/cypress]] — modern JS/TS-only e2e tool; opinionated, in-browser model, strong DX
+- [[entities/focalboard]] — open-source self-hosted PM; Trello alternative; maintenance status uncertain
+- [[entities/iso-9126]] — deprecated 1991/2001 quality standard; full sub-characteristics, four-part structure, defect vs nonconformity
+- [[entities/iso-iec-25010]] — current (2011) software quality standard; eight characteristics, 31 sub-characteristics; SQuaRE series
+- [[entities/jira]] — dominant enterprise issue tracker; configurable workflows; JQL
+- [[entities/jmeter]] — Apache JMeter; open-source JVM-based performance testing tool; the de-facto open-source default
+- [[entities/loadrunner]] — legacy enterprise performance testing tool (OpenText); deep protocol support; expensive
+- [[entities/neoload]] — modern enterprise performance testing tool (Tricentis); CI/CD-friendly
+- [[entities/playwright]] — Microsoft's modern multi-browser, multi-language e2e tool; auto-waiting, built-in tracing
+- [[entities/qase]] — modern test management tool; clean UX, free tier
+- [[entities/selenium-webdriver]] — the longest-established browser automation tool; W3C standard; polyglot
+- [[entities/testim]] — AI-augmented low-code automation tool (Tricentis); ⚠️ NOT a TestRail alternative — automation, not management
+- [[entities/testlink]] — open-source free test management tool; self-hosted; older UX
+- [[entities/testomat]] — modern test management with strong automation integration (Selenium/Cypress/Playwright/BDD)
+- [[entities/testrail]] — most-used dedicated test management product; standalone; integrates with major trackers
+- [[entities/trello]] — Atlassian-owned lightweight kanban tool; smallest of the PM tools; visual board UI
+- [[entities/zephyr]] — Atlassian-aligned test management; deep Jira integration; Scale + Squad variants
+
+## Topics
+
+_(none yet)_

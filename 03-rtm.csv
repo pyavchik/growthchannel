@@ -1,0 +1,6 @@
+requirement_id,requirement_text,test_case_ids,coverage_status,latest_run_status,notes
+REQ-001,User can log in with valid email and password,"TC-001,TC-002,TC-008",covered,passed,
+REQ-002,Password must be ≥ 8 characters with digit and capital,"TC-003,TC-004,TC-005",covered,passed,
+REQ-003,Account locks after 5 failed login attempts,"TC-006,TC-007",covered,passed,
+REQ-004,Order confirmation email sent within 30 seconds,TC-020,covered,failed,Defect BUG-007 filed
+REQ-005,[your requirement here],,not_covered,,
