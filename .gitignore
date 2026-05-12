@@ -12,6 +12,36 @@ Thumbs.db
 .env
 .env.local
 
+# MCP server config (contains plaintext API tokens)
+.mcp.json
+
 # Large evidence files — uncomment if you don't want them in git
 # evidence/*.mp4
 # evidence/*.mov
+
+# bug-evidence files attached to Jira (do not commit)
+grow-*.png
+grow-*.txt
+
+# Node / Playwright suite
+node_modules/
+playwright-report/
+test-results/
+/blob-report/
+/playwright/.cache/
+
+# Allure reporter
+allure-results/
+allure-report/
+
+# Historical run debris (rotated by hand during iteration; do not commit)
+allure-results.prev*/
+test-results.prev*/
+node_modules.old/
+
+# Ad-hoc audit script outputs — keep on disk for reference, don't commit
+audit*.json
+audit*.err
+
+# Marketing-site screenshot evidence (gc-*.png from manual recon)
+gc-*.png

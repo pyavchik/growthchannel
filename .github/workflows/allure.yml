@@ -1,0 +1,96 @@
+name: Playwright + Allure → GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # Weekly synthetic re-run on Mondays 06:00 UTC — catches marketing-site
+    # decay (link rot, telemetry drift) on a cadence instead of only on push.
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Allow only one concurrent deployment; let in-flight runs finish so the report
+# always reflects the latest completed test cycle.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: Run Playwright (public surface)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers (chromium only)
+        run: npx playwright install --with-deps chromium
+
+      - name: Run Playwright — synthetics + marketing regression
+        # The regression suite intentionally documents known bugs (GROW-8..18).
+        # Some will fail until the bugs are fixed — that is the point of the
+        # report. continue-on-error lets the Allure publish step run anyway.
+        run: npx playwright test --project=synthetics --project=regression-marketing
+        continue-on-error: true
+
+      - name: Upload allure-results artifact (for the deploy job)
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results
+          retention-days: 7
+          if-no-files-found: error
+
+  build-report:
+    name: Build Allure report
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17 (Allure CLI is JVM-based)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Download allure-results
+        uses: actions/download-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results
+
+      - name: Install Allure commandline
+        run: npm install -g allure-commandline@2.32.0
+
+      - name: Generate Allure HTML report
+        run: allure generate allure-results --clean -o allure-report
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: allure-report
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build-report
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
