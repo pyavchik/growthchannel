@@ -2,7 +2,7 @@
 type: concept
 tags: [fundamentals, bug-report, artifact, communication]
 sources: 3
-updated: 2026-05-09
+updated: 2026-05-12
 ---
 
 # Bug Report
@@ -67,6 +67,25 @@ Format:
 3. Fill the 'Shipping Details' form
 ```
 
+#### Make it readable by any role
+
+A senior nuance Mate doesn't address: **bug reports are read by engineers, PMs, designers, support, and execs — not just engineers.** Steps to Reproduce that require a specific toolchain (bash + curl, a Python script, a Postman collection) are a discoverability gap, not a defect, but they cost real reproductions.
+
+The pattern that works:
+
+- **Manual path first** — numbered, sequential, browser-based by default. Anyone with a browser and DevTools (F12) can follow.
+- **Quick verification alternative second** — a script, DevTools console snippet, API call, or curl one-liner. Welcome *in addition*, never *instead of* the manual path.
+
+The reason: a Steps section that's bash-only excludes anyone running Windows without WSL, anyone on a different shell, and anyone who works in tools rather than terminals. The manual path is the floor; the snippet is the speed bonus.
+
+#### Match the bug's signal, not paraphrased surface text
+
+When the bug's defining property is structural (an HTML attribute, an HTTP status, a network request to a specific host, an href pattern), the Steps to Reproduce should pin that structural property — not paraphrase the visible text that *describes* the property in the bug filer's prose. A Steps section that tells a reproducer to *"find the link referencing X"* depends on the reproducer interpreting the prose correctly; a Steps section that says *"open DevTools → Elements → search for `rel=\"canonical\"`"* doesn't.
+
+This is the bug-report equivalent of the locator-drift principle in [[regression-testing]]: **the right matcher is the property whose unchanged presence IS the bug**, not the description of it. A bug filed against a CTA whose visible text is the single word `here` will be invisible to anyone searching the page for the bug's prose; the reproducer needs the FAQ section + the surrounding sentence + the href pattern.
+
+The cost of paraphrased Steps is real: a reproducer who can't find the bug concludes it's fixed and moves on. The bug ships again.
+
 ### Expected & Actual — be specific
 
 - **Expected**: aim beyond "the application shouldn't crash." Describe what the user thought would happen.
@@ -74,11 +93,53 @@ Format:
 
 > 💡 "Nothing happens" isn't only a bad summary, but also a bad "actual result". ([[sources/mate-academy-bug-report-fields]])
 
+### Visual proof — capture at file time, not later
+
+Mate lists Visual proof as field #6 but says nothing about *when* to capture it. The senior practice: **capture the proof artifact at the same time you write the description, not as a deferred TODO.** "Screenshot to be attached" becomes a forever-TODO; the bug ships to engineering without the very evidence that field #6 demands.
+
+Three reasons this matters beyond obeying the field:
+
+1. **Reproduction-by-screenshot.** A screenshot from a real session is harder to fake or get wrong than a textual description. The engineer reproduces *the same scene* you saw, not a translation of it.
+2. **The proof-capture step doubles as fact-checking the diagnosis.** Reproducing a bug in a real browser before publishing the root cause often corrects the root cause. Bugs found via automated tools (crawler, curl, scripts) surface *symptoms*; only a real-browser reproduction confirms the cause. Skipping this step ships speculation as fact.
+3. **Empty placeholders rot.** A bug filed with "screenshot to be attached" 99% of the time stays that way after the filer moves on. The artifact has to land before the bug leaves the filer's hands.
+
+Per bug type:
+
+| Bug type | Artifact to capture |
+|---|---|
+| UI / visual | Full-page screenshot of the failing state |
+| Functional flow spanning multiple screens | Screen recording (Loom / ffmpeg / Playwright trace) |
+| Runtime / JS | Browser console capture (text, not screenshot — so it's searchable) |
+| Network / API | HAR file or curl-equivalent (request + response, including headers) |
+| Backend / server | Log line excerpts with timestamps; correlation IDs if available |
+| Performance | Lighthouse / WebPageTest trace, not just "felt slow" |
+
+The cost is small (one extra browser action), the payoff is large (the bug stays useful when the filer is on holiday, the diagnosis stays honest, the field that the template demands is actually populated).
+
 ## Key guidelines
 
 - **Clarity over English.** A grammatically broken but unambiguous report is better than polished prose that obscures the issue.
 - **Keep it short.** Concise reports save time. Engineers read fast.
 - **One issue per report.** Don't bundle unrelated bugs — each should be triageable, prioritizable, and assignable independently.
+
+## Description vs comments — what belongs where
+
+A bug report has *two* writeable areas: the **description** field and the **comment thread**. Mate's lesson treats them as one and addresses neither distinction. The senior practice is to keep them clearly separate:
+
+| Field | What goes here |
+|---|---|
+| **Description** | The *current* best understanding of the bug. Steps, environment, expected, actual, impact, suggested fix direction. Dense, actionable, no archaeology. Anyone reading should be able to start working in 60 seconds. |
+| **Comments** | The *audit trail*. Hypotheses tested, severity re-evaluated, description rewritten and why, re-verification runs, decisions made. Append-only narrative of how the team got to the current understanding. |
+
+### Why the separation matters
+
+- **Engineers read fast.** A description that contains meta-commentary about its own history (*"originally we thought…", "this used to say…", "updated on date X"*) is noise to someone trying to fix the bug. The signal-to-noise ratio of the description is its most-read property.
+- **The tracker already keeps description edit history for free.** Any change you make to the description is recorded. Inline "update notes" duplicate that audit trail for no payoff.
+- **Comments are the right place for thinking.** When you re-verify a bug, downgrade severity, narrow the scope hypothesis, or rewrite the Steps to Reproduce, a comment is the durable record. The description gets the *result*; the comment gets the *reasoning*.
+
+### A practical rule
+
+**If a sentence wants to refer to the bug report itself rather than the bug, it belongs in a comment.** Meta-commentary, version history, "as of [date]" annotations, "thanks to [person] for catching this" — all of those go in comments. The description always reads as the current truth.
 
 ## Severity vs Priority
 

@@ -2,7 +2,7 @@
 type: concept
 tags: [fundamentals, bug-report, triage, classification]
 sources: 1
-updated: 2026-05-09
+updated: 2026-05-12
 ---
 
 # Severity and Priority
@@ -73,6 +73,28 @@ A tester filing a bug at S1 doesn't mean the bug gets fixed first — only that 
 - **SLAs per cell.** Mature teams attach response/resolution SLAs to each severity × priority cell — e.g., "S1+P0 = ack within 1h, fix within 24h."
 - **Severity inflation is a real failure mode.** Testers tempted to file every bug at S1 to "make it get fixed" undermine the whole signal. Senior testers calibrate.
 
+## Scope as a severity multiplier — when it's legitimate
+
+The canonical severity scale is defined per-instance: severity describes the technical impact of *one occurrence* of the bug. But many real defects don't occur once — they occur across a whole template, section, or class of pages, all from a single root cause.
+
+When the per-instance impact is small but the *scope is wide*, severity becomes ambiguous. The senior calibration is to allow a **one-level multiplier** above the per-instance classification, with explicit guardrails so it doesn't become a backdoor for inflation:
+
+- **The rule.** A defect affecting an entire template, section, or class of pages may be nudged up one severity level above its per-instance classification. The reasoning must be recorded in the bug description so the audit trail is explicit.
+- **Worked examples.**
+  - A single page missing a `<link rel="canonical">` tag is **S4** (cosmetic, no functional impact). Ten articles missing canonical *because of a shared template* is **S3** — the scope makes it worth tracking and fixing in a normal release cycle, not deferring as hygiene work.
+  - A single page with a CORS-blocked tracking pixel might be **S3**. The same error on 35 content pages with measurable telemetry loss is **S2** — because the multiplier crosses a threshold of *systemic customer impact*.
+
+### Guardrails
+
+- **Only one level of nudge.** *S4 → S3* or *S3 → S2* is reasonable. *S4 → S2* means the bug is mis-classified, not multiplied — go back and re-read the matrix.
+- **Apply only when scope is confirmed.** A template-level fix, evidence of multi-page recurrence, or a single source of truth that *demonstrably* renders on many pages. Don't apply to single-page bugs that *could* affect more pages in theory.
+- **The multiplier is a severity adjustment, not a priority adjustment.** Priority remains the PM / owner call about urgency.
+- **Single-source breakage rendered widely is different from distributed breakage.** A typo in one template that renders on every page is *one cosmetic bug rendered N times* (severity unchanged). Ten independent template files all missing the same element is *N defects of the same class* (severity multiplier applies). The distinction is whether the fix is one place or N places.
+
+### Why this rule exists
+
+Severity inflation is a real failure mode (see "Senior nuance" above). A blanket "scope = nudge up" rule would let every bug filer inflate by re-framing scope. The guardrails above keep the rule meaningful: scope multiplies severity only when the bug is *genuinely systemic*, not when the rendering is repetitive.
+
 ## Related
 
 - [[bug-report]] — severity and priority are fields on the bug report.
@@ -82,4 +104,4 @@ A tester filing a bug at S1 doesn't mean the bug gets fixed first — only that 
 ## Open threads
 
 - **SLA-per-cell** — the concrete operational layer (response/resolution times per severity × priority combination) — needs a source.
-- **Severity calibration** — how teams keep severity meaningful when filers are tempted to inflate — senior-relevant; needs a source.
+- ~~**Severity calibration** — how teams keep severity meaningful when filers are tempted to inflate — senior-relevant; needs a source.~~ *Partially addressed by the "Scope as a severity multiplier" section above. Still open: how to detect inflation across a team systematically (calibration audits, severity distribution dashboards).*

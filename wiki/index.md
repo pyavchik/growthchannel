@@ -172,4 +172,7 @@ Catalog of every page in this wiki. Format: `- [[path/page]] — one-line summar
 
 ## Topics
 
-_(none yet)_
+- [[topics/marketing-site-audit-recipe]] — recipe for auditing a public marketing site for production bugs (link rot, telemetry decay, SEO gaps); pairs link-checker + Playwright; promotable to a CI synthetic check
+- [[topics/playwright-suite-tiered]] — recipe for a three-tier Playwright suite (synthetics + bug-regression + deferred-app) when test-account auth is still a blocker; covers soft vs hard assertion split, noise allowlist discipline, Jira-ID spec naming
+- [[topics/test-case-authoring-conventions]] — conventions on top of [[concepts/test-case]]: naming pattern, one-assertion-per-case heuristic, single-vs-dual coverage links, steps fidelity, per-case vs per-batch authoring cadence, review anti-patterns
+- [[topics/qa-process-bootstrap-startup]] — 5-step recipe for the first QA hire to stand up a working process from scratch (recon → tracker → folders → smoke → strategy)
